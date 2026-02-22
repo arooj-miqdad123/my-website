@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register – IntelliHostel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="auth-page">
+  <div class="bg-grid"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <nav class="navbar">
+    <div class="logo"><span class="logo-icon">⬡</span><span>Intelli<strong>Hostel</strong></span></div>
+    <div class="nav-links">
+      <a href="index.html">Login</a>
+      <a href="register.html" class="active">Register</a>
+    </div>
+  </nav>
+
+  <main class="auth-main register-main">
+    <div class="auth-card wide-card">
+      <div class="auth-header">
+        <div class="auth-badge">New Student</div>
+        <h1>Create Account</h1>
+        <p>Register karein — room automatically assign hoga</p>
+      </div>
+
+      <div class="steps">
+        <div class="step active" data-step="1"><span>1</span> Personal Info</div>
+        <div class="step-line"></div>
+        <div class="step" data-step="2"><span>2</span> Preferences</div>
+        <div class="step-line"></div>
+        <div class="step" data-step="3"><span>3</span> Room Assign</div>
+      </div>
+
+      <form id="registerForm">
+        <!-- Step 1 -->
+        <div class="form-step active" id="step1">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <div class="input-wrap"><span class="input-icon">◉</span><input type="text" id="regName" placeholder="Ali Hassan"/></div>
+              <span class="field-error" id="regNameErr"></span>
+            </div>
+            <div class="form-group">
+              <label>Student ID</label>
+              <div class="input-wrap"><span class="input-icon">◈</span><input type="text" id="regStdId" placeholder="2024-CS-001"/></div>
+              <span class="field-error" id="regStdIdErr"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email</label>
+              <div class="input-wrap"><span class="input-icon">✦</span><input type="email" id="regEmail" placeholder="student@uni.edu"/></div>
+              <span class="field-error" id="regEmailErr"></span>
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <div class="input-wrap"><span class="input-icon">◎</span><input type="tel" id="regPhone" placeholder="03XX-XXXXXXX"/></div>
+              <span class="field-error" id="regPhoneErr"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Department</label>
+              <div class="input-wrap select-wrap">
+                <span class="input-icon">⬡</span>
+                <select id="regDept">
+                  <option value="">Select Department</option>
+                  <option>Computer Science</option>
+                  <option>Electrical Engineering</option>
+                  <option>Mechanical Engineering</option>
+                  <option>Business Administration</option>
+                  <option>Mathematics</option>
+                  <option>Physics</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <span class="field-error" id="regDeptErr"></span>
+            </div>
+            <div class="form-group">
+              <label>Semester</label>
+              <div class="input-wrap select-wrap">
+                <span class="input-icon">◑</span>
+                <select id="regSemester">
+                  <option value="">Select Semester</option>
+                  <option>1st</option><option>2nd</option><option>3rd</option>
+                  <option>4th</option><option>5th</option><option>6th</option>
+                  <option>7th</option><option>8th</option>
+                </select>
+              </div>
+              <span class="field-error" id="regSemErr"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Password</label>
+              <div class="input-wrap"><span class="input-icon">◈</span><input type="password" id="regPass" placeholder="Password likhein"/></div>
+              <div class="password-strength">
+                <div class="strength-bar"><div class="strength-fill" id="strengthFill"></div></div>
+                <span id="strengthText">Strength</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Confirm Password</label>
+              <div class="input-wrap"><span class="input-icon">◈</span><input type="password" id="regPassConf" placeholder="Dobara likhein"/></div>
+              <span class="field-error" id="regPassErr"></span>
+            </div>
+          </div>
+          <div class="step-actions">
+            <button type="button" class="btn-primary" id="toStep2">Next: Preferences →</button>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="form-step" id="step2">
+          <div class="pref-title">Room preference select karein (optional)</div>
+          <div class="pref-grid">
+            <div class="pref-card" data-pref="single"><div class="pref-icon">🛏️</div><div class="pref-name">Single Room</div><div class="pref-desc">Sirf aapke liye</div></div>
+            <div class="pref-card" data-pref="double"><div class="pref-icon">🛏🛏</div><div class="pref-name">Double Sharing</div><div class="pref-desc">Ek roommate</div></div>
+            <div class="pref-card" data-pref="triple"><div class="pref-icon">🏠</div><div class="pref-name">Triple Sharing</div><div class="pref-desc">Do roommates</div></div>
+          </div>
+          <div class="form-row" style="margin-top:24px">
+            <div class="form-group">
+              <label>Floor Preference</label>
+              <div class="input-wrap select-wrap">
+                <span class="input-icon">⬡</span>
+                <select id="regFloor">
+                  <option value="">Koi preference nahi</option>
+                  <option value="G">Ground Floor</option>
+                  <option value="2">2nd Floor</option>
+                  <option value="3">3rd Floor</option>
+                  <option value="4">4th Floor</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Special Requirements</label>
+              <div class="input-wrap"><span class="input-icon">◎</span><input type="text" id="regSpecial" placeholder="e.g. Near washroom"/></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Emergency Contact Name</label>
+            <div class="input-wrap"><span class="input-icon">◉</span><input type="text" id="regEmergName" placeholder="Parent / Guardian"/></div>
+          </div>
+          <div class="form-group">
+            <label>Emergency Contact Phone</label>
+            <div class="input-wrap"><span class="input-icon">◎</span><input type="tel" id="regEmergPhone" placeholder="03XX-XXXXXXX"/></div>
+          </div>
+          <div class="step-actions two-btns">
+            <button type="button" class="btn-secondary" id="toStep1">← Back</button>
+            <button type="button" class="btn-primary" id="toStep3">Register & Allocate Room →</button>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="form-step" id="step3">
+          <div class="allocation-result">
+            <div class="alloc-loading" id="allocLoading">
+              <div class="spinner-ring"></div>
+              <p>Room allocate ho raha hai...</p>
+              <p class="sub">Best room match kar rahe hain</p>
+            </div>
+            <div class="alloc-success" id="allocSuccess" style="display:none">
+              <div class="success-icon">✓</div>
+              <h2>Room Allocated!</h2>
+              <p>Aapka room automatically assign ho gaya</p>
+              <div class="room-card-result">
+                <div class="rcr-row"><span>Room Number</span><strong id="resRoomNo">—</strong></div>
+                <div class="rcr-row"><span>Block</span><strong id="resBlock">—</strong></div>
+                <div class="rcr-row"><span>Floor</span><strong id="resFloor">—</strong></div>
+                <div class="rcr-row"><span>Room Type</span><strong id="resType">—</strong></div>
+                <div class="rcr-row"><span>Allocated To</span><strong id="resName">—</strong></div>
+              </div>
+              <a href="dashboard.html" class="btn-primary" style="margin-top:24px;display:inline-block;text-decoration:none">Dashboard →</a>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/register.js"></script>
+</body>
+</html>

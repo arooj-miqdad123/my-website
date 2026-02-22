@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Room – IntelliHostel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="dashboard-page">
+  <div class="bg-grid"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo"><span class="logo-icon">⬡</span><span>Intelli<strong>Hostel</strong></span></div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="nav-item"><span class="nav-icon">◉</span>Dashboard</a>
+      <a href="my-room.html"   class="nav-item active"><span class="nav-icon">🛏</span>My Room</a>
+    </nav>
+    <div class="sidebar-footer">
+      <button class="btn-logout" id="logoutBtn">⬡ Logout</button>
+    </div>
+  </aside>
+  <div class="topbar">
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <div class="topbar-title">My Room</div>
+    <div class="topbar-user">
+      <div class="user-avatar" id="userAvatar">S</div>
+      <span id="topbarName">Loading...</span>
+    </div>
+  </div>
+  <main class="dash-main">
+    <div class="page-header"><h1>Room Information</h1><p>Aapke allocated room ki details</p></div>
+    <div class="room-full-card">
+      <div class="rfc-top">
+        <div class="rfc-room-num" id="rfcRoomNum">—</div>
+        <div class="rfc-status"><span class="status-badge active">Active</span></div>
+      </div>
+      <div class="rfc-grid">
+        <div class="rfc-info-block"><div class="rib-label">Block</div><div class="rib-val" id="rfcBlock">—</div></div>
+        <div class="rfc-info-block"><div class="rib-label">Floor</div><div class="rib-val" id="rfcFloor">—</div></div>
+        <div class="rfc-info-block"><div class="rib-label">Room Type</div><div class="rib-val" id="rfcType">—</div></div>
+        <div class="rfc-info-block"><div class="rib-label">Capacity</div><div class="rib-val" id="rfcCapacity">—</div></div>
+        <div class="rfc-info-block"><div class="rib-label">Allocated On</div><div class="rib-val" id="rfcDate">—</div></div>
+        <div class="rfc-info-block"><div class="rib-label">Monthly Rent</div><div class="rib-val" id="rfcRent">—</div></div>
+      </div>
+    </div>
+    <div class="dash-card" id="roommateCard">
+      <div class="card-header"><h3>Roommates</h3></div>
+      <div class="roommate-list" id="roommateList"><p style="color:var(--text-muted)">Loading...</p></div>
+    </div>
+    <div class="dash-card">
+      <div class="card-header"><h3>Room Facilities</h3></div>
+      <div class="facilities-grid">
+        <div class="fac-item"><span>📶</span> WiFi</div>
+        <div class="fac-item"><span>❄️</span> AC (On Request)</div>
+        <div class="fac-item"><span>🪑</span> Study Table</div>
+        <div class="fac-item"><span>🛏</span> Bed + Mattress</div>
+        <div class="fac-item"><span>🔒</span> Locker</div>
+        <div class="fac-item"><span>🚿</span> Attached Washroom</div>
+      </div>
+    </div>
+    <div class="dash-card">
+      <div class="card-header"><h3>Room Rules</h3></div>
+      <div class="rules-list">
+        <div class="rule-item"><span class="rule-num">01</span> Lights out by 12 midnight on weekdays.</div>
+        <div class="rule-item"><span class="rule-num">02</span> No visitors after 8 PM.</div>
+        <div class="rule-item"><span class="rule-num">03</span> Keep the room clean at all times.</div>
+        <div class="rule-item"><span class="rule-num">04</span> Cooking inside rooms is prohibited.</div>
+        <div class="rule-item"><span class="rule-num">05</span> Report maintenance issues immediately.</div>
+      </div>
+    </div>
+  </main>
+  <script src="js/dashboard.js"></script>
+  <script src="js/my-room.js"></script>
+</body>
+</html>

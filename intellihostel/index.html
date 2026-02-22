@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IntelliHostel – Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="auth-page">
+  <div class="bg-grid"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <nav class="navbar">
+    <div class="logo"><span class="logo-icon">⬡</span><span>Intelli<strong>Hostel</strong></span></div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Login</a>
+      <a href="register.html">Register</a>
+    </div>
+  </nav>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <div class="auth-header">
+        <div class="auth-badge">Student Portal</div>
+        <h1>Welcome Back</h1>
+        <p>Login to view your allocated room details</p>
+      </div>
+      <form id="loginForm" class="auth-form">
+        <div class="form-group">
+          <label>Student ID / Email</label>
+          <div class="input-wrap">
+            <span class="input-icon">✦</span>
+            <input type="text" id="loginId" placeholder="Student ID ya email"/>
+          </div>
+          <span class="field-error" id="loginIdErr"></span>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <div class="input-wrap">
+            <span class="input-icon">◈</span>
+            <input type="password" id="loginPass" placeholder="Password"/>
+            <span class="toggle-pass" id="togglePass">👁</span>
+          </div>
+          <span class="field-error" id="loginPassErr"></span>
+        </div>
+        <button type="button" class="btn-primary" id="loginBtn">
+          <span class="btn-text">Login to Portal</span>
+          <span class="btn-loader" style="display:none">●●●</span>
+        </button>
+        <p class="auth-switch">Account nahi? <a href="register.html">Register karein</a></p>
+      </form>
+      <div id="loginMsg" class="form-message" style="display:none"></div>
+    </div>
+
+    <div class="auth-info">
+      <div class="info-headline">
+        <h2>Automated<br/>Room Allocation<br/><em>System</em></h2>
+        <p>IntelliHostel register hone par automatically room assign karta hai.</p>
+      </div>
+      <div class="info-stats">
+        <div class="stat"><span class="stat-num">18</span><span class="stat-label">Total Rooms</span></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Auto Assign</span></div>
+        <div class="stat"><span class="stat-num">&lt;1s</span><span class="stat-label">Assign Time</span></div>
+      </div>
+      <div class="info-features">
+        <div class="feat">⬡ Registration pe instant room assignment</div>
+        <div class="feat">⬡ Real-time room availability</div>
+        <div class="feat">⬡ Student dashboard with full details</div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
